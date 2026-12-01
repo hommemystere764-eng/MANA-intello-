@@ -1,0 +1,6 @@
+{
+  "name": "MANA ENTELO",
+  "description": "Jeu mobile éducatif de réflexion et de culture générale avec 200 niveaux et 8 catégories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
